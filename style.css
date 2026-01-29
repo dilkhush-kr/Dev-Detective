@@ -1,0 +1,145 @@
+* {
+  box-sizing: border-box;
+}
+
+
+body {
+  font-family: Arial, sans-serif;
+  background: #0f172a;
+  color: white;
+  margin: 0;
+  padding: 0;
+}
+
+.app {
+  max-width: 500px;
+  margin: 50px auto;
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.search-box {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.search-box input {
+  flex: 1;
+  padding: 8px;
+}
+
+.search-box button {
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+.hidden {
+  display: none;
+}
+
+.profile {
+  margin-top: 15px;
+}
+
+.profile img {
+  width: 100px;
+  border-radius: 50%;
+}
+
+#profileLink {
+  color: #38bdf8;
+  text-decoration: none;
+}
+
+
+.repos {
+  margin-top: 25px;
+  text-align: left;
+  padding-left: 10px;
+  margin-left: 30px;
+}
+
+.repos ul {
+  list-style: none;
+  padding: 0;
+   /* margin-left: 15px; */
+}
+
+.repos li {
+  padding: 8px 0;
+  border-bottom: 1px solid #334155;
+}
+
+.repos a {
+  color: #38bdf8;
+  text-decoration: none;
+}
+
+.repos span {
+  font-size: 12px;
+  color: #cbd5f5;
+}
+
+h2{
+  margin-left: 30px;
+}
+.battle-box {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+  margin-left: 30px;
+}
+
+.battle-result {
+  display: flex;
+  gap: 40px;
+  margin: 30px 30px;
+  margin-bottom: 40px;
+  
+}
+
+.player-card {
+  flex: 1;
+  height: 200px;
+  max-width: 500px;
+  padding: 20px;
+  border-radius: 12px;
+  background: #1e293b;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.player-card h3 {
+  margin: 10px 0 5px;
+}
+
+.player-card p {
+  margin: 0;
+  opacity: 0.85;
+}
+
+.player-card img {
+  width: 80px;
+  border-radius: 50%;
+}
+
+.winner {
+  border: 2px solid #22c55e;
+   background: linear-gradient(135deg, #052e16, #064e3b);
+}
+
+.loser {
+  border: 2px solid #ef4444;
+   background: linear-gradient(135deg, #450a0a, #7f1d1d);
+}
+
+hr {
+  margin: 40px 0;
+  border: none;
+  height: 1px;
+  background: #334155;
+}
+

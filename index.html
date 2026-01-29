@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dev Detective</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="app">
+    <h1>Dev Detective 🕵️‍♂️</h1>
+
+    <div class="search-box">
+      <input type="text" id="usernameInput" placeholder="Enter GitHub username">
+      <button id="searchBtn">Search</button>
+    </div>
+
+    <!-- Loading -->
+    <div id="loading" class="hidden">Loading...</div>
+
+    <!-- Error -->
+    <div id="error" class="hidden">User Not Found ❌</div>
+
+    <!-- Profile Card -->
+    <div id="profile" class="profile hidden">
+      <img id="avatar" src="" alt="avatar">
+      <h2 id="name"></h2>
+      <p id="bio"></p>
+      <p id="joinDate"></p>
+      <a id="profileLink" href="" target="_blank">View Profile</a>
+    </div>
+  </div>
+
+  <!-- repo list -->
+   <div id="repos" class="repos hidden">
+      <h3>Latest Repositories</h3>
+      <ul id="repoList"></ul>
+   </div>
+
+   
+   <!-- battle mode -->
+    <hr>
+
+<h2>Battle Mode ⚔️</h2>
+
+<div class="battle-box">
+  <input type="text" id="user1" placeholder="GitHub username 1">
+  <input type="text" id="user2" placeholder="GitHub username 2">
+  <button id="battleBtn">Battle</button>
+</div>
+
+<div class="battle-result">
+  <div id="player1" class="player-card"></div>
+  <div id="player2" class="player-card"></div>
+</div>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
